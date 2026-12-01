@@ -25,7 +25,7 @@ const HomeProjects = () => {
           date="2026"
           description="A privacy-first Chrome extension built with React and TypeScript that uses AI to categorize pages in real time and block distractions. It includes deep focus intentions, custom categories with daily limits, local-first inference (LM Studio or BYOK), and usage stats with backup/restore."
           imgUrl="/projectThumbnails/MindCap.webp"
-          visitUrl="https://aurelien.pautet.net/MindCap/"
+          visitUrl="https://mindcap.work"
           skills={["React", "Ts"]}
         />
         <ProjectCard
